@@ -1,0 +1,21 @@
+School_ID,District_Name,School_Type,Enrollment_Size,Free_Reduced_Lunch_Percentage,Avg_Math_Score,Avg_Literacy_Score,Teacher_Student_Ratio,Per_Pupil_Expenditure,Met_Annual_Progress_Goal
+1001,Central Unified,High School,1850,0.45,78.5,82.1,1:18,14500.25,TRUE
+1002,Northwood ISD,Elementary,520,0.68,65.2,71.4,1:15,12100.00,FALSE
+1003,Coastal Region SD,Middle School,910,0.32,85.9,88.0,1:20,15850.75,TRUE
+1004,Central Unified,Elementary,650,0.55,72.1,75.8,1:16,13250.50,TRUE
+1005,Westside PDS,High School,2100,0.72,60.5,64.9,1:22,11800.00,FALSE
+1006,Northwood ISD,Middle School,780,0.40,79.0,80.5,1:17,14900.20,TRUE
+1007,Coastal Region SD,Elementary,450,0.25,91.3,95.1,1:14,16500.90,TRUE
+1008,Southwest Academy,High School,1550,0.60,70.1,73.5,1:19,13800.00,FALSE
+1009,Westside PDS,Elementary,580,0.85,58.8,61.2,1:15,11500.30,FALSE
+1010,Central Unified,Middle School,1050,0.50,75.4,77.9,1:18,14200.10,TRUE
+1011,Southwest Academy,Elementary,390,0.35,88.7,90.3,1:13,15950.80,TRUE
+1012,Northwood ISD,High School,1400,0.52,73.8,77.0,1:20,13550.40,TRUE
+1013,Coastal Region SD,High School,1750,0.28,87.1,89.5,1:19,16100.60,TRUE
+1014,Westside PDS,Middle School,820,0.78,63.0,67.5,1:21,11950.15,FALSE
+1015,Southwest Academy,Middle School,680,0.48,77.5,79.1,1:17,14350.55,TRUE
+1016,Central Unified,High School,1950,0.65,68.9,71.2,1:21,12800.70,FALSE
+1017,Northwood ISD,Elementary,490,0.38,81.5,84.7,1:16,15050.35,TRUE
+1018,Coastal Region SD,Middle School,950,0.30,84.0,86.2,1:18,15700.85,TRUE
+1019,Westside PDS,Elementary,610,0.90,55.1,58.0,1:14,11300.95,FALSE
+1020,Southwest Academy,High School,1600,0.58,71.5,74.8,1:20,13950.10,TRUE
